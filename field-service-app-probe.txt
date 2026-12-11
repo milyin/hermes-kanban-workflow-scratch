@@ -1,1 +1,1 @@
-synthetic probe 1\n
+synthetic probe 2\n
